@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "تمرین 1", "کدهای تمارین\تمرین 1.csproj", "{4688EBFF-3E37-479F-8147-32E822A68321}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "تمرین 2", "تمرین 2\تمرین 2.csproj", "{41CCE1C2-7AB3-4F56-B61B-C682CFAF1879}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "تمرین 3", "تمرین 4\تمرین 3.csproj", "{66798C8C-E403-480E-8120-58566E02C0A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "تمرین 4.1", "تمرین 4.1\تمرین 4.1.csproj", "{8624F3DA-BA59-4B2E-94A0-FF49F20323CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "تمرین 5", "تمرین 5\تمرین 5.csproj", "{D3A41088-E4AF-4CAF-B0DA-E8F094733AA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "تمرین 6", "تمرین 6\تمرین 6.csproj", "{B63808DC-8BC4-46A6-8592-BADF8468A9CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4688EBFF-3E37-479F-8147-32E822A68321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4688EBFF-3E37-479F-8147-32E822A68321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4688EBFF-3E37-479F-8147-32E822A68321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4688EBFF-3E37-479F-8147-32E822A68321}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41CCE1C2-7AB3-4F56-B61B-C682CFAF1879}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41CCE1C2-7AB3-4F56-B61B-C682CFAF1879}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41CCE1C2-7AB3-4F56-B61B-C682CFAF1879}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41CCE1C2-7AB3-4F56-B61B-C682CFAF1879}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66798C8C-E403-480E-8120-58566E02C0A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66798C8C-E403-480E-8120-58566E02C0A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66798C8C-E403-480E-8120-58566E02C0A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66798C8C-E403-480E-8120-58566E02C0A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8624F3DA-BA59-4B2E-94A0-FF49F20323CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8624F3DA-BA59-4B2E-94A0-FF49F20323CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8624F3DA-BA59-4B2E-94A0-FF49F20323CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8624F3DA-BA59-4B2E-94A0-FF49F20323CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3A41088-E4AF-4CAF-B0DA-E8F094733AA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3A41088-E4AF-4CAF-B0DA-E8F094733AA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3A41088-E4AF-4CAF-B0DA-E8F094733AA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3A41088-E4AF-4CAF-B0DA-E8F094733AA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B63808DC-8BC4-46A6-8592-BADF8468A9CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B63808DC-8BC4-46A6-8592-BADF8468A9CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B63808DC-8BC4-46A6-8592-BADF8468A9CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B63808DC-8BC4-46A6-8592-BADF8468A9CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {193EAF79-4DA9-4580-9FED-3A3A2C4AD6CB}
+	EndGlobalSection
+EndGlobal
